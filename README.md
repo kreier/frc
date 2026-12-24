@@ -1,4 +1,7 @@
 # FRC - First Robotics Competition
+
+![GitHub License](https://img.shields.io/github/license/kreier/frc)
+
 Documentation of FRC at SSIS in collaboration with Team 426 [Zombie Apocalypse Counter Task Force](https://zactf426.com/) from the Bronx, NY. Made possible thanks to the great teamwork of [Evan Weinberg](https://evanweinberg.com/) and [Keith Violette](https://sites.google.com/view/keithviolettesprojects/home).
 
 ## Outlook
